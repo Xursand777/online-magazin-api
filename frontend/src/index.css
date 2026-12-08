@@ -152,6 +152,16 @@
   .material-symbols-outlined.fill-icon {
     font-variation-settings: 'FILL' 1;
   }
+
+  /* Ikonka shrifti hali yuklanmagan (birinchi kirish, sekin internet):
+     ligature matni ("shopping_cart") ko'rinmasin va layout sakramasin —
+     ikonka 1em kvadrat joy egallab, bo'sh turadi. .icons-ready ni
+     index.html dagi skript qo'shadi. */
+  html:not(.icons-ready) .material-symbols-outlined {
+    color: transparent !important;
+    width: 1em;
+    overflow: hidden;
+  }
 }
 @layer components {
   #toast-root.bozor-toast-root {
